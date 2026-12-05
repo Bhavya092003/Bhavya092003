@@ -9,13 +9,12 @@
 - 👨‍💻 **About Me**
 
 ```yaml
-name       : Bhavya Singh
-role       : UAV Software | Full-Stack | Data
-university : Delhi Technological University (B.Tech Mechanical Engineering, Minor in Computer Science)
-also       : BS in Data Science and Applications, IIT Madras
-graduating : 2027
-location   : New Delhi, India 🇮🇳
-status     : Open to Data / Product Analytics and Software roles
+Name       : Bhavya Singh
+Role       : UAV Software | Full-Stack | Data
+University : Delhi Technological University (B.Tech Mechanical Engineering, Minor in Computer Science)
+Also       : BS in Data Science and Applications, IIT Madras
+Location   : New Delhi, India 🇮🇳
+Status     : Open to Data / Product Analytics and Software roles
 ```
 
 - 🚁 Built autonomous **UAV** software: ROS2 simulation, YOLO vision pipelines, multi-agent coordination
