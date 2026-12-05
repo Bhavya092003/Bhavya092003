@@ -113,12 +113,15 @@ Status     : Open to Data / Product Analytics and Software roles
 
 <div align="center">
 
-![Bhavya's GitHub stats](https://github-readme-stats.vercel.app/api?username=Bhavya092003&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavya092003&layout=compact&theme=tokyonight&hide_border=true)
+![Profile Details](./profile-summary-card-output/tokyonight/0-profile-details.svg)
+
+![Stats](./profile-summary-card-output/tokyonight/3-stats.svg)
+![Top Languages](./profile-summary-card-output/tokyonight/2-most-commit-language.svg)
+
+![Repos per Language](./profile-summary-card-output/tokyonight/1-repos-per-language.svg)
+![Productive Time](./profile-summary-card-output/tokyonight/4-productive-time.svg)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Bhavya092003&theme=tokyonight&hide_border=true)
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Bhavya092003&bg_color=1a1b27&color=10B981&line=3B82F6&point=FFFFFF&area=true&hide_border=true)](https://github.com/Bhavya092003)
 
 </div>
 
