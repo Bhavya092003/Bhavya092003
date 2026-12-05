@@ -137,6 +137,7 @@ Status     : Open to Data / Product Analytics and Software roles
 ## 🏆 Achievements
 
 ```text
+🥇 2026  1st place, Phase 3, DARPA Triage Challenge
 🥈 2025  2nd place, Phase 2, DARPA Triage Challenge
 🥈 2024  2nd place, Phase 1, DARPA Triage Challenge
 🥈 2024  2nd (simulation phase) and 3rd overall, ICUAS
